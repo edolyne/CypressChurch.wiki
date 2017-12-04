@@ -53,11 +53,11 @@ This option will change the heigh of the Hero if there is a Hero Image
 
 **Fixed**
 
-The fixed size will display using a consistent ratio. The image size that should be uploaded to the control panel is `2000px x 720px`
+The fixed size will display using a consistent ratio. The image size that should be uploaded to the control panel is `2000px x 720px` and the dpi setting should be `72`
 
 **Image Size**
 
-This option will cause the hero to be shown based on the dimensions of the uploaded image. This is great if an image does not fit the typical fixed ratio size. For uploads to the control panel, these should be done at `1680px x your desired height`
+This option will cause the hero to be shown based on the dimensions of the uploaded image. This is great if an image does not fit the typical fixed ratio size. For uploads to the control panel, the image dimensions should be `1680px x your desired height` and the dpi setting should be `72`
 
 **Text Size**
 
